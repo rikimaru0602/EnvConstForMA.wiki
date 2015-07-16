@@ -7,14 +7,14 @@ Welcome to the Environmental Construction for MA wiki!
 2. Eclipse for Scala  
 参考URL --> http://scala-ide.org/download/sdk.html  
 ②以下のすべてのアカウントを作成  
-1. AWS
-2. GitHub
-3. DockerHUB
-4. chatworks
+1. AWS  
+2. GitHub  
+3. DockerHUB  
+4. chatworks  
 
 [Macの方]  
 以下をすべてインストール  
-1. better text tool
-2. Extra finder
+1. better text tool  
+2. Extra finder  
 
 以上  
