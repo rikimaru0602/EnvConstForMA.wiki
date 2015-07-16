@@ -4,7 +4,7 @@ Welcome to the Environmental Construction for MA wiki!
 ①以下をすべてインストール  
 1. Sublime text 3  
 参考URL --> http://qiita.com/lunatea/items/53f4adcc6ea3f316e781  
-2. Eclipse for Scala
+2. Eclipse for Scala  
 参考URL --> http://scala-ide.org/download/sdk.html  
 ②以下のすべてのアカウントを作成
 1. AWS
@@ -17,4 +17,4 @@ Welcome to the Environmental Construction for MA wiki!
 1. better text tool
 2. Extra finder
 
-以上
+以上  
