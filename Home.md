@@ -28,7 +28,7 @@ Welcome to the Environmental Construction for MA wiki!
  * [Mongo Management Studio](http://www.litixsoft.de/english/mms/)  
  * ソースツリー(モダンアーキテクチャのメンバーのみ)   
 
- * [CoreOS AMI](https://console.aws.amazon.com/ec2/home?region=ap-northeast-1#launchAmi=ami-22d27b22)  
  * [VirtualBox](https://www.virtualbox.org/wiki/Downloads)  
  * [Vagrant](https://www.vagrantup.com/downloads.html)  
  * [Lift](http://liftweb.net/download)  
+ * [CoreOS AMI](https://console.aws.amazon.com/ec2/home?region=ap-northeast-1#launchAmi=ami-22d27b22)  
