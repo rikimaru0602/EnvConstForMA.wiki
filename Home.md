@@ -32,3 +32,16 @@ Welcome to the Environmental Construction for MA wiki!
  * [Vagrant](https://www.vagrantup.com/downloads.html)  
  * [Lift](http://liftweb.net/download)  
  * [CoreOS AMI](https://console.aws.amazon.com/ec2/home?region=ap-northeast-1#launchAmi=ami-22d27b22)  
+
+***
+
+`val c = Counter.where(_.c > 0).orderDesc(_.c).get()`  
+`var k = 1`  
+  c match {
+    case Some(in) =>
+      Counter.createRecord.c(in.c.get + 1).save(true); k = in.c.get + 1
+    case None => Counter.createRecord.c(1).save(true)
+  }
+
+  // replace the contents of the element with id "time" with the date
+  def howdy = "#time *" #> (date.map(_.toString) + "  counter:" + k.toString() )
