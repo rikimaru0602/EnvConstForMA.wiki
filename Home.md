@@ -23,5 +23,5 @@ Welcome to the Environmental Construction for MA wiki!
 * 当日にダウンロード＆インストールするもの（事前には何もしないでください） 
  * [sbt](http://www.scala-sbt.org/0.13/tutorial/ja/)  
  * [mongoDB](https://www.mongodb.org/)
- * [MongoManagementStudio](http://www.litixsoft.de/english/mms/)  
+ * [Mongo Management Studio](http://www.litixsoft.de/english/mms/)  
  * ソースツリー(モダンアーキテクチャのメンバーのみ)   
