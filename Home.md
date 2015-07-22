@@ -27,3 +27,6 @@ Welcome to the Environmental Construction for MA wiki!
  * [mongoDB](https://www.mongodb.org/)
  * [Mongo Management Studio](http://www.litixsoft.de/english/mms/)  
  * ソースツリー(モダンアーキテクチャのメンバーのみ)   
+
+ * [CoreOS AMI](https://console.aws.amazon.com/ec2/home?region=ap-northeast-1#launchAmi=ami-22d27b22)  
+ * [VirtualBox](https://www.virtualbox.org/wiki/Downloads)  
