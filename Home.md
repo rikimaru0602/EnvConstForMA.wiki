@@ -7,14 +7,21 @@ Welcome to the Environmental Construction for MA wiki!
 2. Eclipse for Scala  
 参考URL --> http://scala-ide.org/download/sdk.html  
 ②以下のすべてのアカウントを作成  
-1. AWS  
-2. GitHub  
-3. DockerHUB  
-4. chatworks  
+1. AWS  [リンク](http://aws.amazon.com/jp/)  
+2. GitHub（このサイト！！）  
+3. DockerHub  [リンク](https://hub.docker.com/account/signup/)  
+4. chatworks  [リンク](http://www.chatwork.com/ja/)  
 
 [Macの方]  
 以下をすべてインストール  
-1. better text tool  
-2. Extra finder  
+1. BetterTouchTool　　[リンク](http://www.bettertouchtool.net/)    
+2. XtraFinder  [リンク](https://www.trankynam.com/xtrafinder/)  
 
 以上  
+
+***
+* 当日にダウンロード＆インストールするもの（事前には何もしないでください） 
+ * [sbt](http://www.scala-sbt.org/0.13/tutorial/ja/)  
+ * [mongoDB](https://www.mongodb.org/)
+ * [MongoManagementStudio](http://www.litixsoft.de/english/mms/)  
+ * ソースツリー(モダンアーキテクチャのメンバーのみ)   
